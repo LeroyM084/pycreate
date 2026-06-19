@@ -1,0 +1,5 @@
+name: flask
+description: "Flask — minimalist web microframework"
+deps:
+  - flask
+entry_point: app.py

@@ -1,0 +1,7 @@
+name: viz
+description: "Data visualization: matplotlib, seaborn, plotly, altair"
+deps:
+  - matplotlib
+  - seaborn
+  - plotly
+  - altair

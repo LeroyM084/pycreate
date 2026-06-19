@@ -1,0 +1,5 @@
+name: streamlit
+description: "Streamlit — data apps in pure Python"
+deps:
+  - streamlit
+entry_point: src/main.py

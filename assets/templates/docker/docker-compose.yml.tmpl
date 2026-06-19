@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    container_name: {{.Project.Name}}
+    ports:
+{{- if eq .Project.Framework "flask"}}
+      - "5000:5000"
+{{- else if eq .Project.Framework "fastapi"}}
+      - "8000:8000"
+{{- else}}
+      - "8000:8000"
+{{- end}}
+    volumes:
+      - .:/app

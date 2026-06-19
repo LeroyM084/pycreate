@@ -1,0 +1,7 @@
+name: security
+description: "Crypto & auth: cryptography, bcrypt, pyjwt, passlib"
+deps:
+  - cryptography
+  - bcrypt
+  - pyjwt
+  - passlib

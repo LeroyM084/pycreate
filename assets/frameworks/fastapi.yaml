@@ -1,0 +1,6 @@
+name: fastapi
+description: "FastAPI — typed async API with automatic OpenAPI"
+deps:
+  - fastapi
+  - uvicorn[standard]
+entry_point: main.py

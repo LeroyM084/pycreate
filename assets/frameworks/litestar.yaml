@@ -1,0 +1,6 @@
+name: litestar
+description: "Litestar — high-performance async API framework"
+deps:
+  - litestar
+  - uvicorn[standard]
+entry_point: src/main.py

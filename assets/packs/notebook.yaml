@@ -1,0 +1,7 @@
+name: notebook
+description: "Jupyter stack: jupyterlab, ipykernel, ipywidgets, nbformat"
+deps:
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - nbformat

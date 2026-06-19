@@ -1,0 +1,5 @@
+name: click
+description: "Click — composable command-line interfaces"
+deps:
+  - click
+entry_point: src/main.py

@@ -1,0 +1,6 @@
+name: typer
+description: "Typer — typed CLIs built on Click"
+deps:
+  - typer
+  - rich
+entry_point: src/main.py

@@ -1,0 +1,7 @@
+name: db
+description: "SQL toolkit: sqlalchemy, alembic, psycopg2, asyncpg"
+deps:
+  - sqlalchemy
+  - alembic
+  - psycopg2-binary
+  - asyncpg

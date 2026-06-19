@@ -1,0 +1,7 @@
+name: async
+description: "Async I/O: anyio, aiohttp, aiofiles, trio"
+deps:
+  - anyio
+  - aiohttp
+  - aiofiles
+  - trio

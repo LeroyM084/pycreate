@@ -1,0 +1,7 @@
+name: dl
+description: "Deep learning: torch, transformers, datasets, accelerate"
+deps:
+  - torch
+  - transformers
+  - datasets
+  - accelerate

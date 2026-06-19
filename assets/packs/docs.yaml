@@ -1,0 +1,6 @@
+name: docs
+description: "Documentation: mkdocs, mkdocs-material, mkdocstrings"
+deps:
+  - mkdocs
+  - mkdocs-material
+  - mkdocstrings[python]

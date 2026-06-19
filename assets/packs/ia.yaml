@@ -1,0 +1,6 @@
+name: ia
+description: "Machine learning: pytorch, scikit-learn, numpy"
+deps:
+  - torch
+  - scikit-learn
+  - numpy

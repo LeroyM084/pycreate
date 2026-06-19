@@ -1,0 +1,32 @@
+.PHONY: install run test lint fmt clean
+
+install:
+	uv sync
+
+run:
+{{- if eq .Project.Framework "fastapi"}}
+	uv run uvicorn src.main:app --reload
+{{- else if eq .Project.Framework "litestar"}}
+	uv run uvicorn src.main:app --reload
+{{- else if eq .Project.Framework "streamlit"}}
+	uv run streamlit run src/main.py
+{{- else if eq .Project.Framework "django"}}
+	uv run python manage.py runserver
+{{- else if eq .Project.Framework "flask"}}
+	uv run flask --app src.main run --debug
+{{- else}}
+	uv run python src/main.py
+{{- end}}
+
+test:
+	uv run pytest
+
+lint:
+	uv run ruff check .
+
+fmt:
+	uv run ruff format .
+	uv run black .
+
+clean:
+	rm -rf .pytest_cache .ruff_cache .mypy_cache dist build *.egg-info

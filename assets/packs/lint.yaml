@@ -1,0 +1,7 @@
+name: lint
+description: "Advanced linting & typing: mypy, isort, pylint, bandit"
+deps:
+  - mypy
+  - isort
+  - pylint
+  - bandit

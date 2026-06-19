@@ -1,0 +1,7 @@
+name: scraping
+description: "Web scraping: scrapy, beautifulsoup4, lxml, playwright"
+deps:
+  - scrapy
+  - beautifulsoup4
+  - lxml
+  - playwright

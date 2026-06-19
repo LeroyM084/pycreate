@@ -1,0 +1,4 @@
+name: none
+description: "No framework — plain Python script"
+deps: []
+entry_point: main.py

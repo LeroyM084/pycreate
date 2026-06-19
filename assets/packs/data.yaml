@@ -1,0 +1,6 @@
+name: data
+description: "Data analysis: pandas, numpy, streamlit"
+deps:
+  - pandas
+  - numpy
+  - streamlit

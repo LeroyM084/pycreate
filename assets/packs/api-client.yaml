@@ -1,0 +1,7 @@
+name: api-client
+description: "HTTP & validation: requests, httpx, pydantic, tenacity"
+deps:
+  - requests
+  - httpx
+  - pydantic
+  - tenacity

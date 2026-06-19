@@ -1,0 +1,6 @@
+name: web
+description: "Web stack: requests, httpx, beautifulsoup4"
+deps:
+  - requests
+  - httpx
+  - beautifulsoup4

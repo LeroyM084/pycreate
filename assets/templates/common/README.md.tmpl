@@ -1,0 +1,30 @@
+# {{.Project.Name}}
+
+Generated with [pycreate](https://github.com/LeroyM084/pycreate).
+
+**Framework:** {{.Project.Framework}}
+
+## Dependencies
+
+{{range .Deps}}- {{.}}
+{{end}}
+
+## Getting started
+
+```bash
+uv sync
+uv run python src/main.py
+```
+{{if .Project.Quality}}
+## Quality
+
+Linting and formatting are handled by [ruff](https://docs.astral.sh/ruff/) and
+[black](https://black.readthedocs.io/). A pre-commit configuration is provided.
+
+```bash
+uv run ruff check .
+uv run ruff format .
+uv run black .
+uv run pre-commit install   # one-time, registers the git hook
+```
+{{end}}

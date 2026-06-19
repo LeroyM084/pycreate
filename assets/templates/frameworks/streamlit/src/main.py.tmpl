@@ -1,0 +1,9 @@
+import streamlit as st
+
+st.set_page_config(page_title="{{.Project.Name}}", layout="wide")
+
+st.title("{{.Project.Name}}")
+st.write("Hello from {{.Project.Name}} (Streamlit)")
+
+name = st.text_input("Your name", "world")
+st.success(f"Hello, {name}!")

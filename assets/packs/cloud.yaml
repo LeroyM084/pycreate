@@ -1,0 +1,6 @@
+name: cloud
+description: "Cloud SDKs: boto3, google-cloud-storage, azure-storage-blob"
+deps:
+  - boto3
+  - google-cloud-storage
+  - azure-storage-blob

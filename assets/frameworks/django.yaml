@@ -1,0 +1,6 @@
+name: django
+description: "Django — batteries-included web framework"
+deps:
+  - django
+  - gunicorn
+entry_point: manage.py

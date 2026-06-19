@@ -1,0 +1,11 @@
+from django.http import HttpResponse
+from django.urls import path
+
+
+def index(request):  # type: ignore[no-untyped-def]
+    return HttpResponse("Hello from {{.Project.Name}} (Django)")
+
+
+urlpatterns = [
+    path("", index),
+]

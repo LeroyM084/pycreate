@@ -1,0 +1,15 @@
+from litestar import Litestar, get
+
+
+@get("/")
+async def index() -> dict[str, str]:
+    return {"message": "Hello from {{.Project.Name}} (Litestar)"}
+
+
+app = Litestar(route_handlers=[index])
+
+
+if __name__ == "__main__":
+    import uvicorn
+
+    uvicorn.run("src.main:app", host="0.0.0.0", port=8000, reload=True)

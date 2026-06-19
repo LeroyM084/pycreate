@@ -1,0 +1,7 @@
+name: cli
+description: "CLI building blocks: typer, rich, click, questionary"
+deps:
+  - typer
+  - rich
+  - click
+  - questionary

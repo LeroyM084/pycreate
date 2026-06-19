@@ -1,0 +1,7 @@
+name: nlp
+description: "Natural language: spacy, nltk, transformers, sentence-transformers"
+deps:
+  - spacy
+  - nltk
+  - transformers
+  - sentence-transformers

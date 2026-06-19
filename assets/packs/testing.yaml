@@ -1,0 +1,7 @@
+name: testing
+description: "Testing toolkit: pytest, coverage, mock, hypothesis"
+deps:
+  - pytest
+  - pytest-cov
+  - pytest-mock
+  - hypothesis
